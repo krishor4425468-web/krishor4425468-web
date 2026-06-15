@@ -1,16 +1,66 @@
-## Hi there 👋
+# 🎬 SJW.VIBE 👋
 
-<!--
-**krishor4425468-web/krishor4425468-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Video Editor | Anime Editor | Gaming Editor | Creative Creator
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!  
+I create high-quality **anime edits, gaming videos, reels, and cinematic content** with creative storytelling and smooth visual effects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Every frame has a story. Every edit has a purpose. ✨
+
+---
+
+## 🎨 About Me
+
+🎬 Video Editor & Content Creator  
+🎌 Anime / AMV Editor  
+🎮 Gaming Video Editor  
+📱 Short-form Reel Editor  
+✨ Creative Visual Storyteller  
+
+I focus on creating engaging edits with:
+- Smooth transitions
+- Cinematic effects
+- Beat sync editing
+- Color grading
+- Visual storytelling
+
+---
+
+## 🛠️ My Editing Skills
+
+🎞️ Video Editing  
+🎨 Motion Graphics  
+⚡ Visual Effects  
+🎵 Audio Sync  
+🌈 Color Grading  
+📲 Reels & Short Content
+
+---
+
+## 🚀 My Portfolio
+
+🌐 Website:
+https://sjwvibe-editor.lovable.app/
+
+---
+
+## 📱 Connect With Me
+
+📷 Instagram:
+https://www.instagram.com/sjw.vibe
+
+▶️ YouTube:
+yt.openinapp.co/kpkz0
+
+📧 Email:
+king.bola2938@gmail.com
+
+---
+
+## 🎯 My Goal
+
+To create premium edits that entertain, inspire and leave an impact.
+
+Thanks for visiting my profile! 🚀
+
+#SJWVIBE #VideoEditor #AnimeEditor
